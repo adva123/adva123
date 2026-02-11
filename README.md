@@ -1,7 +1,7 @@
 Hi 👋 I'm Adva Layani
 ---
 Skills
----
+
 ## Tech Stack
 
 ### Programming
