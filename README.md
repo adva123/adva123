@@ -1,16 +1,32 @@
-## Hi there 👋
+Hi 👋 I'm Adva Layani
 
-<!--
-**adva123/adva123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at Bar-Ilan University  
+Former Data Analyst, IDF Prime Minister's Office  
+BeSafe Hackathon Finalist – 2nd Place (QueenB x AppsFlyer)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+### Programming
+Python • Java • C • JavaScript
+
+### Web Development
+React • HTML • CSS • Three.js
+
+### Backend
+Node.js • Express • REST APIs
+
+### Computer Vision
+MediaPipe Hands
+
+### Tools
+Git • GitHub • VS Code • Excel (VBA)
+
+---
+
+## Featured Project
+
+🎮 **Netropolis – 3D Educational Game**  
+A web-based interactive game teaching online safety through gesture-controlled gameplay.  
+Built with React, Three.js, Node.js, and MediaPipe.
