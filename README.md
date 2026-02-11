@@ -1,8 +1,10 @@
-Hi 👋 I'm Adva Layani
----
-Skills
+#Hi 👋 I'm Adva Layani
 
-## Tech Stack
+---
+
+##Skills
+
+### Tech Stack
 
 ### Programming
 Python • Java • C • JavaScript
